@@ -1,0 +1,14 @@
+.hero__title {
+    border: 3px solid var(--border-color);
+    padding: 10px 15px;
+    color: var(--title-color);
+    font-size: 1.5rem;
+}
+
+.header__hero {
+    font-size: 1.5em;
+}
+
+.hero__description {
+   color: var(--text-color);
+}
